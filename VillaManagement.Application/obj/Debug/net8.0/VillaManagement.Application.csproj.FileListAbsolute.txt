@@ -1,0 +1,15 @@
+D:\Dhinesh\C# Subjects\ASP\ASP .Net MVC Projects\VillaManagement.Application\bin\Debug\net8.0\VillaManagement.Application.deps.json
+D:\Dhinesh\C# Subjects\ASP\ASP .Net MVC Projects\VillaManagement.Application\bin\Debug\net8.0\VillaManagement.Application.dll
+D:\Dhinesh\C# Subjects\ASP\ASP .Net MVC Projects\VillaManagement.Application\bin\Debug\net8.0\VillaManagement.Application.pdb
+D:\Dhinesh\C# Subjects\ASP\ASP .Net MVC Projects\VillaManagement.Application\bin\Debug\net8.0\VillaManagement.Domain.dll
+D:\Dhinesh\C# Subjects\ASP\ASP .Net MVC Projects\VillaManagement.Application\bin\Debug\net8.0\VillaManagement.Domain.pdb
+D:\Dhinesh\C# Subjects\ASP\ASP .Net MVC Projects\VillaManagement.Application\obj\Debug\net8.0\VillaManagement.Application.csproj.AssemblyReference.cache
+D:\Dhinesh\C# Subjects\ASP\ASP .Net MVC Projects\VillaManagement.Application\obj\Debug\net8.0\VillaManagement.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Dhinesh\C# Subjects\ASP\ASP .Net MVC Projects\VillaManagement.Application\obj\Debug\net8.0\VillaManagement.Application.AssemblyInfoInputs.cache
+D:\Dhinesh\C# Subjects\ASP\ASP .Net MVC Projects\VillaManagement.Application\obj\Debug\net8.0\VillaManagement.Application.AssemblyInfo.cs
+D:\Dhinesh\C# Subjects\ASP\ASP .Net MVC Projects\VillaManagement.Application\obj\Debug\net8.0\VillaManagement.Application.csproj.CoreCompileInputs.cache
+D:\Dhinesh\C# Subjects\ASP\ASP .Net MVC Projects\VillaManagement.Application\obj\Debug\net8.0\VillaMan.B2751005.Up2Date
+D:\Dhinesh\C# Subjects\ASP\ASP .Net MVC Projects\VillaManagement.Application\obj\Debug\net8.0\VillaManagement.Application.dll
+D:\Dhinesh\C# Subjects\ASP\ASP .Net MVC Projects\VillaManagement.Application\obj\Debug\net8.0\refint\VillaManagement.Application.dll
+D:\Dhinesh\C# Subjects\ASP\ASP .Net MVC Projects\VillaManagement.Application\obj\Debug\net8.0\VillaManagement.Application.pdb
+D:\Dhinesh\C# Subjects\ASP\ASP .Net MVC Projects\VillaManagement.Application\obj\Debug\net8.0\ref\VillaManagement.Application.dll

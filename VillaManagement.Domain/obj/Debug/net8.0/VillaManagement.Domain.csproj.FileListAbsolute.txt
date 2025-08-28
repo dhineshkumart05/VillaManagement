@@ -1,0 +1,11 @@
+D:\Dhinesh\C# Subjects\ASP\ASP .Net MVC Projects\VillaManagement.Domain\bin\Debug\net8.0\VillaManagement.Domain.deps.json
+D:\Dhinesh\C# Subjects\ASP\ASP .Net MVC Projects\VillaManagement.Domain\bin\Debug\net8.0\VillaManagement.Domain.dll
+D:\Dhinesh\C# Subjects\ASP\ASP .Net MVC Projects\VillaManagement.Domain\bin\Debug\net8.0\VillaManagement.Domain.pdb
+D:\Dhinesh\C# Subjects\ASP\ASP .Net MVC Projects\VillaManagement.Domain\obj\Debug\net8.0\VillaManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Dhinesh\C# Subjects\ASP\ASP .Net MVC Projects\VillaManagement.Domain\obj\Debug\net8.0\VillaManagement.Domain.AssemblyInfoInputs.cache
+D:\Dhinesh\C# Subjects\ASP\ASP .Net MVC Projects\VillaManagement.Domain\obj\Debug\net8.0\VillaManagement.Domain.AssemblyInfo.cs
+D:\Dhinesh\C# Subjects\ASP\ASP .Net MVC Projects\VillaManagement.Domain\obj\Debug\net8.0\VillaManagement.Domain.csproj.CoreCompileInputs.cache
+D:\Dhinesh\C# Subjects\ASP\ASP .Net MVC Projects\VillaManagement.Domain\obj\Debug\net8.0\VillaManagement.Domain.dll
+D:\Dhinesh\C# Subjects\ASP\ASP .Net MVC Projects\VillaManagement.Domain\obj\Debug\net8.0\refint\VillaManagement.Domain.dll
+D:\Dhinesh\C# Subjects\ASP\ASP .Net MVC Projects\VillaManagement.Domain\obj\Debug\net8.0\VillaManagement.Domain.pdb
+D:\Dhinesh\C# Subjects\ASP\ASP .Net MVC Projects\VillaManagement.Domain\obj\Debug\net8.0\ref\VillaManagement.Domain.dll
