@@ -1,6 +1,8 @@
 using Microsoft.EntityFrameworkCore;
+using VillaManagement.Application.Common.Interfaces;
 using VillaManagement.Infrastructure;
 using VillaManagement.Infrastructure.Data;
+using VillaManagement.Infrastructure.Repository;
 namespace VillaManagement
 {
     public class Program
@@ -16,6 +18,9 @@ namespace VillaManagement
             //GetConnection 
             builder.Services.AddDbContext<ApplicationDbContext>(option => 
             option.UseSqlServer(builder.Configuration.GetConnectionString("Defaultconnection")));
+
+            //builder.Services.AddScoped<IVillaRepository, VillaRepository>();
+            builder.Services.AddScoped<IUnitOfWork,UnitOfWork>();
 
             var app = builder.Build();
 

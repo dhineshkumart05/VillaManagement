@@ -22,4 +22,8 @@
     <ProjectReference Include="..\VillaManagement.Infrastructure\VillaManagement.Infrastructure.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="wwwroot\images\VillaImage\" />
+  </ItemGroup>
+
 </Project>
